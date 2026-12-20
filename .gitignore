@@ -1,0 +1,8 @@
+# python files
+**/.idea/**
+
+# script used for testing some code, not relevant
+Code/Test.py
+
+# Output directory is made within the script
+Code/Output

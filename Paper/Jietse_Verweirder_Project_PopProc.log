@@ -1,0 +1,637 @@
+This is pdfTeX, Version 3.14159265-2.6-1.40.21 (MiKTeX 20.10) (preloaded format=pdflatex 2020.10.15)  24 APR 2021 14:03
+entering extended mode
+**./Jietse_Verweirder_Project_PopProc.tex
+(Jietse_Verweirder_Project_PopProc.tex
+LaTeX2e <2020-10-01> patch level 1
+L3 programming layer <2020-10-05> xparse <2020-03-03>
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2020/04/10 v1.4m Standard LaTeX document class
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo
+File: size11.clo 2020/04/10 v1.4m Standard LaTeX file (size option)
+)
+\c@part=\count175
+\c@section=\count176
+\c@subsection=\count177
+\c@subsubsection=\count178
+\c@paragraph=\count179
+\c@subparagraph=\count180
+\c@figure=\count181
+\c@table=\count182
+\abovecaptionskip=\skip47
+\belowcaptionskip=\skip48
+\bibindent=\dimen138
+)
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/a4wide\a4wide.sty
+Package: a4wide 1994/08/30
+
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/ntgclass\a4.sty
+Package: a4 2020/02/18 v1.2g A4 based page layout
+))
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2020/09/23 v2.17i AMS math features
+\@mathmargin=\skip49
+
+For additional information on amsmath, use the `?' option.
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+Package: amstext 2000/06/29 v2.01 AMS text
+
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks15
+\ex@=\dimen139
+)) (C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.st
+y
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen140
+) (C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2016/03/08 v2.02 operator names
+)
+\inf@bad=\count183
+LaTeX Info: Redefining \frac on input line 234.
+\uproot@=\count184
+\leftroot@=\count185
+LaTeX Info: Redefining \overline on input line 399.
+\classnum@=\count186
+\DOTSCASE@=\count187
+LaTeX Info: Redefining \ldots on input line 496.
+LaTeX Info: Redefining \dots on input line 499.
+LaTeX Info: Redefining \cdots on input line 620.
+\Mathstrutbox@=\box47
+\strutbox@=\box48
+\big@size=\dimen141
+LaTeX Font Info:    Redeclaring font encoding OML on input line 743.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 744.
+\macc@depth=\count188
+\c@MaxMatrixCols=\count189
+\dotsspace@=\muskip16
+\c@parentequation=\count190
+\dspbrk@lvl=\count191
+\tag@help=\toks16
+\row@=\count192
+\column@=\count193
+\maxfields@=\count194
+\andhelp@=\toks17
+\eqnshift@=\dimen142
+\alignsep@=\dimen143
+\tagshift@=\dimen144
+\tagwidth@=\dimen145
+\totwidth@=\dimen146
+\lineht@=\dimen147
+\@envbody=\toks18
+\multlinegap=\skip50
+\multlinetaggap=\skip51
+\mathdisplay@stack=\toks19
+LaTeX Info: Redefining \[ on input line 2923.
+LaTeX Info: Redefining \] on input line 2924.
+) (C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip17
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.st
+y
+Package: graphicx 2020/09/09 v1.2b Enhanced LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2014/10/28 v1.15 key=value parser (DPC)
+\KV@toks@=\toks20
+)
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.st
+y
+Package: graphics 2020/08/30 v1.4c Standard LaTeX Graphics (DPC,SPQR)
+ (C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2016/01/03 v1.10 sin cos tan (DPC)
+)
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphic
+s.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 105.
+
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.
+def
+File: pdftex.def 2020/10/05 v1.2a Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen148
+\Gin@req@width=\dimen149
+)
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
+Package: inputenc 2020/08/01 v1.3d Input encoding file
+\inpenc@prehook=\toks21
+\inpenc@posthook=\toks22
+
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/base\latin1.def
+File: latin1.def 2020/08/01 v1.3d Input encoding file
+))
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+Package: caption 2020/09/12 v3.5b Customizing captions (AR)
+
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
+Package: caption3 2020/09/17 v2.1b caption3 kernel (AR)
+\captionmargin=\dimen150
+\captionmargin@=\dimen151
+\captionwidth=\dimen152
+\caption@tempdima=\dimen153
+\caption@indent=\dimen154
+\caption@parindent=\dimen155
+\caption@hangindent=\dimen156
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count195
+\c@continuedfloat=\count196
+)
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/tools\multicol.sty
+Package: multicol 2019/12/09 v1.8y multicolumn formatting (FMi)
+\c@tracingmulticols=\count197
+\mult@box=\box49
+\multicol@leftmargin=\dimen157
+\c@unbalance=\count198
+\c@collectmore=\count199
+\doublecol@number=\count266
+\multicoltolerance=\count267
+\multicolpretolerance=\count268
+\full@width=\dimen158
+\page@free=\dimen159
+\premulticols=\dimen160
+\postmulticols=\dimen161
+\multicolsep=\skip52
+\multicolbaselineskip=\skip53
+\partial@page=\box50
+\last@line=\box51
+\maxbalancingoverflow=\dimen162
+\mult@rightbox=\box52
+\mult@grightbox=\box53
+\mult@gfirstbox=\box54
+\mult@firstbox=\box55
+\@tempa=\box56
+\@tempa=\box57
+\@tempa=\box58
+\@tempa=\box59
+\@tempa=\box60
+\@tempa=\box61
+\@tempa=\box62
+\@tempa=\box63
+\@tempa=\box64
+\@tempa=\box65
+\@tempa=\box66
+\@tempa=\box67
+\@tempa=\box68
+\@tempa=\box69
+\@tempa=\box70
+\@tempa=\box71
+\@tempa=\box72
+\@tempa=\box73
+\@tempa=\box74
+\@tempa=\box75
+\@tempa=\box76
+\@tempa=\box77
+\@tempa=\box78
+\@tempa=\box79
+\@tempa=\box80
+\@tempa=\box81
+\@tempa=\box82
+\@tempa=\box83
+\@tempa=\box84
+\@tempa=\box85
+\@tempa=\box86
+\@tempa=\box87
+\@tempa=\box88
+\@tempa=\box89
+\@tempa=\box90
+\@tempa=\box91
+\@tempa=\box92
+\c@minrows=\count269
+\c@columnbadness=\count270
+\c@finalcolumnbadness=\count271
+\last@try=\dimen163
+\multicolovershoot=\dimen164
+\multicolundershoot=\dimen165
+\mult@nat@firstbox=\box93
+\colbreak@box=\box94
+\mc@col@check@num=\count272
+)
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.st
+y
+Package: fancyhdr 2019/01/31 v3.10 Extensive control of page headers and footer
+s
+\f@nch@headwidth=\skip54
+\f@nch@O@elh=\skip55
+\f@nch@O@erh=\skip56
+\f@nch@O@olh=\skip57
+\f@nch@O@orh=\skip58
+\f@nch@O@elf=\skip59
+\f@nch@O@erf=\skip60
+\f@nch@O@olf=\skip61
+\f@nch@O@orf=\skip62
+)
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.st
+y
+\lst@mode=\count273
+\lst@gtempboxa=\box95
+\lst@token=\toks23
+\lst@length=\count274
+\lst@currlwidth=\dimen166
+\lst@column=\count275
+\lst@pos=\count276
+\lst@lostspace=\dimen167
+\lst@width=\dimen168
+\lst@newlines=\count277
+\lst@lineno=\count278
+\lst@maxwidth=\dimen169
+
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty
+File: lstmisc.sty 2020/03/24 1.8d (Carsten Heinz)
+\c@lstnumber=\count279
+\lst@skipnumbers=\count280
+\lst@framebox=\box96
+)
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.cf
+g
+File: listings.cfg 2020/03/24 1.8d listings configuration
+))
+Package: listings 2020/03/24 1.8d (Carsten Heinz)
+
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/appendix\appendix.st
+y
+Package: appendix 2020/02/08 v1.2c extra appendix facilities
+\c@@pps=\count281
+\c@@ppsavesec=\count282
+\c@@ppsaveapp=\count283
+)
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/caption\subcaption.s
+ty
+Package: subcaption 2020/08/23 v1.3g Sub-captions (AR)
+\c@subfigure=\count284
+\c@subtable=\count285
+)
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.st
+y
+Package: titlesec 2019/10/16 v2.13 Sectioning titles
+\ttl@box=\box97
+\beforetitleunit=\skip63
+\aftertitleunit=\skip64
+\ttl@plus=\dimen170
+\ttl@minus=\dimen171
+\ttl@toksa=\toks24
+\titlewidth=\dimen172
+\titlewidthlast=\dimen173
+\titlewidthfirst=\dimen174
+) (C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2016/05/11 v2.12 LaTeX color extensions (UK)
+
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.c
+fg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 225.
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1348.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1352.
+Package xcolor Info: Model `RGB' extended on input line 1364.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1366.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1367.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1370.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1371.
+)
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/lipsum\lipsum.sty
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+Package: expl3 2020-10-05 L3 programming layer (loader) 
+
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-
+pdftex.def
+File: l3backend-pdftex.def 2020-09-24 L3 backend support: PDF output (pdfTeX)
+\l__kernel_color_stack_int=\count286
+\l__pdf_internal_box=\box98
+))
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xp
+arse.sty
+Package: xparse 2020-10-05 L3 Experimental document command parser
+
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xp
+arse-generic.tex))
+Package: lipsum 2019/01/02 v2.2 150 paragraphs of Lorem Ipsum dummy text
+
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/lipsum\lipsum.ltd.te
+x
+File: lipsum.ltd.tex 2019/01/02 v2.2 The Lorem ipsum dummy text
+)) (Jietse_Verweirder_Project_PopProc.aux)
+\openout1 = `Jietse_Verweirder_Project_PopProc.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 89.
+LaTeX Font Info:    ... okay on input line 89.
+
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf
+.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count287
+\scratchdimen=\dimen175
+\scratchbox=\box99
+\nofMPsegments=\count288
+\nofMParguments=\count289
+\everyMPshowfont=\toks25
+\MPscratchCnt=\count290
+\MPscratchDim=\dimen176
+\MPnumerator=\count291
+\makeMPintoPDFobject=\count292
+\everyMPtoPDFconversion=\toks26
+)
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopd
+f-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+)
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: listings package is loaded.
+Package caption Info: End \AtBeginDocument code.
+\c@lstlisting=\count293
+ (Keywords/Keywords.tex) (Abstract/Abstract.tex)
+(Introduction/Introduction.tex
+<Introduction/GA_Overview.png, id=1, 741.13127pt x 306.54121pt>
+File: Introduction/GA_Overview.png Graphic file (type png)
+<use Introduction/GA_Overview.png>
+Package pdftex.def Info: Introduction/GA_Overview.png  used on input line 5.
+(pdftex.def)             Requested size: 442.65375pt x 183.0842pt.
+) [1
+
+{C:/Users/Eigenaar/AppData/Local/MiKTeX/pdftex/config/pdftex.map}] (Methods/Met
+hods.tex
+
+Package Fancyhdr Warning: \headheight is too small (12.0pt): 
+Make it at least 13.59999pt.
+We now make it that large for the rest of the document.
+This may cause the page layout to be inconsistent, however.
+
+[2 <./Introduction/GA_Overview.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 22--23
+[]\OT1/cmr/m/n/10.95 Arguments for this func-tion were
+ []
+
+[3] [4]) (Results/Results.tex [5] [6]) (Discussion/Discussion.tex) [7]
+(Acknowledgments/Acknowledgments.tex) (References/References.tex
+(Jietse_Verweirder_Project_PopProc.bbl
+Underfull \hbox (badness 10000) in paragraph at lines 4--8
+[]\OT1/cmr/m/n/10.95 O. H. Ba-batunde, L. Arm-strong,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4--8
+\OT1/cmr/m/it/10.95 In-ter-na-tional Jour-nal of Elec-tron-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4--8
+\OT1/cmr/m/it/10.95 ics Com-mu-ni-ca-tion and Com-puter
+ []
+
+)) [8] (Appendices/Appendices.tex (Appendices/APP_Results.tex
+<./Appendices/MutRate/Gen0_MutRate_0.png, id=40, 939.02496pt x 229.42087pt>
+File: ./Appendices/MutRate/Gen0_MutRate_0.png Graphic file (type png)
+<use ./Appendices/MutRate/Gen0_MutRate_0.png>
+Package pdftex.def Info: ./Appendices/MutRate/Gen0_MutRate_0.png  used on input
+ line 9.
+(pdftex.def)             Requested size: 442.65375pt x 108.14987pt.
+<./Appendices/MutRate/Gen5_MutRate_0.png, id=42, 939.02496pt x 229.9059pt>
+File: ./Appendices/MutRate/Gen5_MutRate_0.png Graphic file (type png)
+<use ./Appendices/MutRate/Gen5_MutRate_0.png>
+Package pdftex.def Info: ./Appendices/MutRate/Gen5_MutRate_0.png  used on input
+ line 16.
+(pdftex.def)             Requested size: 442.65375pt x 108.37852pt.
+<./Appendices/MutRate/Gen10_MutRate_0.png, id=43, 939.02496pt x 229.42087pt>
+File: ./Appendices/MutRate/Gen10_MutRate_0.png Graphic file (type png)
+<use ./Appendices/MutRate/Gen10_MutRate_0.png>
+Package pdftex.def Info: ./Appendices/MutRate/Gen10_MutRate_0.png  used on inpu
+t line 23.
+(pdftex.def)             Requested size: 442.65375pt x 108.14987pt.
+<./Appendices/MutRate/GenL_MutRate_0.png, id=44, 939.02496pt x 230.39095pt>
+File: ./Appendices/MutRate/GenL_MutRate_0.png Graphic file (type png)
+<use ./Appendices/MutRate/GenL_MutRate_0.png>
+Package pdftex.def Info: ./Appendices/MutRate/GenL_MutRate_0.png  used on input
+ line 30.
+(pdftex.def)             Requested size: 442.65375pt x 108.60718pt.
+<./Appendices/MutRate/Gen0_MutRate_1.png, id=45, 939.02496pt x 230.87598pt>
+File: ./Appendices/MutRate/Gen0_MutRate_1.png Graphic file (type png)
+<use ./Appendices/MutRate/Gen0_MutRate_1.png>
+Package pdftex.def Info: ./Appendices/MutRate/Gen0_MutRate_1.png  used on input
+ line 43.
+(pdftex.def)             Requested size: 442.65375pt x 108.83582pt.
+<./Appendices/MutRate/GenL_MutRate_1.png, id=46, 939.02496pt x 227.48074pt>
+File: ./Appendices/MutRate/GenL_MutRate_1.png Graphic file (type png)
+<use ./Appendices/MutRate/GenL_MutRate_1.png>
+Package pdftex.def Info: ./Appendices/MutRate/GenL_MutRate_1.png  used on input
+ line 50.
+(pdftex.def)             Requested size: 442.65375pt x 107.23529pt.
+<./Appendices/MutRate/Gen0_MutRate_2.png, id=47, 939.02496pt x 222.14537pt>
+File: ./Appendices/MutRate/Gen0_MutRate_2.png Graphic file (type png)
+<use ./Appendices/MutRate/Gen0_MutRate_2.png>
+Package pdftex.def Info: ./Appendices/MutRate/Gen0_MutRate_2.png  used on input
+ line 63.
+(pdftex.def)             Requested size: 442.65375pt x 104.72018pt.
+<./Appendices/MutRate/GenL_MutRate_2.png, id=48, 939.02496pt x 226.51067pt>
+File: ./Appendices/MutRate/GenL_MutRate_2.png Graphic file (type png)
+<use ./Appendices/MutRate/GenL_MutRate_2.png>
+Package pdftex.def Info: ./Appendices/MutRate/GenL_MutRate_2.png  used on input
+ line 70.
+(pdftex.def)             Requested size: 442.65375pt x 106.778pt.
+<./Appendices/MutRate/Gen0_MutRate_5.png, id=49, 939.02496pt x 226.99571pt>
+File: ./Appendices/MutRate/Gen0_MutRate_5.png Graphic file (type png)
+<use ./Appendices/MutRate/Gen0_MutRate_5.png>
+Package pdftex.def Info: ./Appendices/MutRate/Gen0_MutRate_5.png  used on input
+ line 83.
+(pdftex.def)             Requested size: 442.65375pt x 107.00665pt.
+<./Appendices/MutRate/GenL_MutRate_5.png, id=50, 938.53993pt x 224.08551pt>
+File: ./Appendices/MutRate/GenL_MutRate_5.png Graphic file (type png)
+<use ./Appendices/MutRate/GenL_MutRate_5.png>
+Package pdftex.def Info: ./Appendices/MutRate/GenL_MutRate_5.png  used on input
+ line 90.
+(pdftex.def)             Requested size: 442.65375pt x 105.68607pt.
+<./Appendices/MutRate/Gen0_MutRate_10.png, id=51, 938.0549pt x 227.96577pt>
+File: ./Appendices/MutRate/Gen0_MutRate_10.png Graphic file (type png)
+<use ./Appendices/MutRate/Gen0_MutRate_10.png>
+Package pdftex.def Info: ./Appendices/MutRate/Gen0_MutRate_10.png  used on inpu
+t line 103.
+(pdftex.def)             Requested size: 442.65375pt x 107.57526pt.
+<./Appendices/MutRate/GenL_MutRate_10.png, id=52, 939.02496pt x 225.5406pt>
+File: ./Appendices/MutRate/GenL_MutRate_10.png Graphic file (type png)
+<use ./Appendices/MutRate/GenL_MutRate_10.png>
+Package pdftex.def Info: ./Appendices/MutRate/GenL_MutRate_10.png  used on inpu
+t line 110.
+(pdftex.def)             Requested size: 442.65375pt x 106.3207pt.
+<./Appendices/MutRate/Gen0_MutRate_20.png, id=53, 939.02496pt x 228.93584pt>
+File: ./Appendices/MutRate/Gen0_MutRate_20.png Graphic file (type png)
+<use ./Appendices/MutRate/Gen0_MutRate_20.png>
+Package pdftex.def Info: ./Appendices/MutRate/Gen0_MutRate_20.png  used on inpu
+t line 123.
+(pdftex.def)             Requested size: 442.65375pt x 107.92122pt.
+<./Appendices/MutRate/GenL_MutRate_20.png, id=54, 939.02496pt x 228.4508pt>
+File: ./Appendices/MutRate/GenL_MutRate_20.png Graphic file (type png)
+<use ./Appendices/MutRate/GenL_MutRate_20.png>
+Package pdftex.def Info: ./Appendices/MutRate/GenL_MutRate_20.png  used on inpu
+t line 130.
+(pdftex.def)             Requested size: 442.65375pt x 107.69258pt.
+<./Appendices/MutRate/Gen0_MutRate_50.png, id=55, 939.02496pt x 226.02563pt>
+File: ./Appendices/MutRate/Gen0_MutRate_50.png Graphic file (type png)
+<use ./Appendices/MutRate/Gen0_MutRate_50.png>
+Package pdftex.def Info: ./Appendices/MutRate/Gen0_MutRate_50.png  used on inpu
+t line 143.
+(pdftex.def)             Requested size: 442.65375pt x 106.54935pt.
+<./Appendices/MutRate/GenL_MutRate_50.png, id=56, 939.02496pt x 224.57054pt>
+File: ./Appendices/MutRate/GenL_MutRate_50.png Graphic file (type png)
+<use ./Appendices/MutRate/GenL_MutRate_50.png>
+Package pdftex.def Info: ./Appendices/MutRate/GenL_MutRate_50.png  used on inpu
+t line 150.
+(pdftex.def)             Requested size: 442.65375pt x 105.86342pt.
+<./Appendices/MutRate/Gen0_MutRate_100.png, id=57, 939.02496pt x 226.99571pt>
+File: ./Appendices/MutRate/Gen0_MutRate_100.png Graphic file (type png)
+<use ./Appendices/MutRate/Gen0_MutRate_100.png>
+Package pdftex.def Info: ./Appendices/MutRate/Gen0_MutRate_100.png  used on inp
+ut line 163.
+(pdftex.def)             Requested size: 442.65375pt x 107.00665pt.
+<./Appendices/MutRate/GenL_MutRate_100.png, id=58, 939.02496pt x 224.57054pt>
+File: ./Appendices/MutRate/GenL_MutRate_100.png Graphic file (type png)
+<use ./Appendices/MutRate/GenL_MutRate_100.png>
+Package pdftex.def Info: ./Appendices/MutRate/GenL_MutRate_100.png  used on inp
+ut line 170.
+(pdftex.def)             Requested size: 442.65375pt x 105.86342pt.
+<./Appendices/PopSize/Gen0_PopSize_10.png, id=59, 939.02496pt x 223.60046pt>
+File: ./Appendices/PopSize/Gen0_PopSize_10.png Graphic file (type png)
+<use ./Appendices/PopSize/Gen0_PopSize_10.png>
+Package pdftex.def Info: ./Appendices/PopSize/Gen0_PopSize_10.png  used on inpu
+t line 186.
+(pdftex.def)             Requested size: 442.65375pt x 105.40611pt.
+<./Appendices/PopSize/GenL_PopSize_10.png, id=60, 939.02496pt x 236.21135pt>
+File: ./Appendices/PopSize/GenL_PopSize_10.png Graphic file (type png)
+<use ./Appendices/PopSize/GenL_PopSize_10.png>
+Package pdftex.def Info: ./Appendices/PopSize/GenL_PopSize_10.png  used on inpu
+t line 193.
+(pdftex.def)             Requested size: 442.65375pt x 111.35094pt.
+<./Appendices/PopSize/Gen0_PopSize_20.png, id=61, 939.02496pt x 226.51067pt>
+File: ./Appendices/PopSize/Gen0_PopSize_20.png Graphic file (type png)
+<use ./Appendices/PopSize/Gen0_PopSize_20.png>
+Package pdftex.def Info: ./Appendices/PopSize/Gen0_PopSize_20.png  used on inpu
+t line 206.
+(pdftex.def)             Requested size: 442.65375pt x 106.778pt.
+<./Appendices/PopSize/GenL_PopSize_20.png, id=62, 939.02496pt x 227.96577pt>
+File: ./Appendices/PopSize/GenL_PopSize_20.png Graphic file (type png)
+<use ./Appendices/PopSize/GenL_PopSize_20.png>
+Package pdftex.def Info: ./Appendices/PopSize/GenL_PopSize_20.png  used on inpu
+t line 213.
+(pdftex.def)             Requested size: 442.65375pt x 107.46394pt.
+<./Appendices/PopSize/Gen0_PopSize_50.png, id=63, 939.02496pt x 224.57054pt>
+File: ./Appendices/PopSize/Gen0_PopSize_50.png Graphic file (type png)
+<use ./Appendices/PopSize/Gen0_PopSize_50.png>
+Package pdftex.def Info: ./Appendices/PopSize/Gen0_PopSize_50.png  used on inpu
+t line 226.
+(pdftex.def)             Requested size: 442.65375pt x 105.86342pt.
+<./Appendices/PopSize/GenL_PopSize_50.png, id=64, 939.02496pt x 226.02563pt>
+File: ./Appendices/PopSize/GenL_PopSize_50.png Graphic file (type png)
+<use ./Appendices/PopSize/GenL_PopSize_50.png>
+Package pdftex.def Info: ./Appendices/PopSize/GenL_PopSize_50.png  used on inpu
+t line 233.
+(pdftex.def)             Requested size: 442.65375pt x 106.54935pt.
+<./Appendices/PopSize/Gen0_PopSize_100.png, id=65, 938.0549pt x 227.96577pt>
+File: ./Appendices/PopSize/Gen0_PopSize_100.png Graphic file (type png)
+<use ./Appendices/PopSize/Gen0_PopSize_100.png>
+Package pdftex.def Info: ./Appendices/PopSize/Gen0_PopSize_100.png  used on inp
+ut line 246.
+(pdftex.def)             Requested size: 442.65375pt x 107.57526pt.
+<./Appendices/PopSize/GenL_PopSize_100.png, id=66, 939.02496pt x 225.5406pt>
+File: ./Appendices/PopSize/GenL_PopSize_100.png Graphic file (type png)
+<use ./Appendices/PopSize/GenL_PopSize_100.png>
+Package pdftex.def Info: ./Appendices/PopSize/GenL_PopSize_100.png  used on inp
+ut line 253.
+(pdftex.def)             Requested size: 442.65375pt x 106.3207pt.
+<./Appendices/Clonal/Gen0_Clonal.png, id=67, 939.02496pt x 235.24127pt>
+File: ./Appendices/Clonal/Gen0_Clonal.png Graphic file (type png)
+<use ./Appendices/Clonal/Gen0_Clonal.png>
+Package pdftex.def Info: ./Appendices/Clonal/Gen0_Clonal.png  used on input lin
+e 275.
+(pdftex.def)             Requested size: 442.65375pt x 110.89363pt.
+<./Appendices/Clonal/GenL_Clonal.png, id=68, 939.02496pt x 227.48074pt>
+File: ./Appendices/Clonal/GenL_Clonal.png Graphic file (type png)
+<use ./Appendices/Clonal/GenL_Clonal.png>
+Package pdftex.def Info: ./Appendices/Clonal/GenL_Clonal.png  used on input lin
+e 282.
+(pdftex.def)             Requested size: 442.65375pt x 107.23529pt.
+<./Appendices/Clonal/Gen0_NonClonal.png, id=69, 938.53993pt x 227.48074pt>
+File: ./Appendices/Clonal/Gen0_NonClonal.png Graphic file (type png)
+<use ./Appendices/Clonal/Gen0_NonClonal.png>
+Package pdftex.def Info: ./Appendices/Clonal/Gen0_NonClonal.png  used on input 
+line 295.
+(pdftex.def)             Requested size: 442.65375pt x 107.28735pt.
+<./Appendices/Clonal/GenL_NonClonal.png, id=70, 939.02496pt x 225.5406pt>
+File: ./Appendices/Clonal/GenL_NonClonal.png Graphic file (type png)
+<use ./Appendices/Clonal/GenL_NonClonal.png>
+Package pdftex.def Info: ./Appendices/Clonal/GenL_NonClonal.png  used on input 
+line 302.
+(pdftex.def)             Requested size: 442.65375pt x 106.3207pt.
+) [9] [10 <./Appendices/MutRate/Gen0_MutRate_0.png> <./Appendices/MutRate/Gen5_
+MutRate_0.png> <./Appendices/MutRate/Gen10_MutRate_0.png> <./Appendices/MutRate
+/GenL_MutRate_0.png>] [11 <./Appendices/MutRate/Gen0_MutRate_1.png> <./Appendic
+es/MutRate/GenL_MutRate_1.png>] [12 <./Appendices/MutRate/Gen0_MutRate_2.png> <
+./Appendices/MutRate/GenL_MutRate_2.png>] [13 <./Appendices/MutRate/Gen0_MutRat
+e_5.png> <./Appendices/MutRate/GenL_MutRate_5.png>] [14 <./Appendices/MutRate/G
+en0_MutRate_10.png> <./Appendices/MutRate/GenL_MutRate_10.png>] [15 <./Appendic
+es/MutRate/Gen0_MutRate_20.png> <./Appendices/MutRate/GenL_MutRate_20.png>] [16
+ <./Appendices/MutRate/Gen0_MutRate_50.png> <./Appendices/MutRate/GenL_MutRate_
+50.png>] [17 <./Appendices/MutRate/Gen0_MutRate_100.png> <./Appendices/MutRate/
+GenL_MutRate_100.png>] [18 <./Appendices/PopSize/Gen0_PopSize_10.png> <./Append
+ices/PopSize/GenL_PopSize_10.png>] [19 <./Appendices/PopSize/Gen0_PopSize_20.pn
+g> <./Appendices/PopSize/GenL_PopSize_20.png>] [20 <./Appendices/PopSize/Gen0_P
+opSize_50.png> <./Appendices/PopSize/GenL_PopSize_50.png>] [21 <./Appendices/Po
+pSize/Gen0_PopSize_100.png> <./Appendices/PopSize/GenL_PopSize_100.png>] [22 <.
+/Appendices/Clonal/Gen0_Clonal.png> <./Appendices/Clonal/GenL_Clonal.png>] [23 
+<./Appendices/Clonal/Gen0_NonClonal.png> <./Appendices/Clonal/GenL_NonClonal.pn
+g>]
+(C:\Users\Eigenaar\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.st
+y
+File: lstlang1.sty 2020/03/24 1.8d listings language file
+) (../Code/PopProc_Project_Jietse_Verweirder.py [24
+
+] [25] [26] [27] [28]
+[29])) [30] (Jietse_Verweirder_Project_PopProc.aux) ) 
+Here is how much of TeX's memory you used:
+ 6905 strings out of 480236
+ 113792 string characters out of 2879132
+ 1114290 words of memory out of 3000000
+ 23307 multiletter control sequences out of 15000+200000
+ 543640 words of font info for 59 fonts, out of 3000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 60i,11n,67p,4190b,1913s stack positions out of 5000i,500n,10000p,200000b,50000s
+<C:/Users/Eigenaar/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/Eige
+naar/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C
+:/Users/Eigenaar/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/c
+mbx9.pfb><C:/Users/Eigenaar/AppData/Local/Programs/MiKTeX/fonts/type1/public/am
+sfonts/cm/cmbxti10.pfb><C:/Users/Eigenaar/AppData/Local/Programs/MiKTeX/fonts/t
+ype1/public/amsfonts/cm/cmmi10.pfb><C:/Users/Eigenaar/AppData/Local/Programs/Mi
+KTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/Eigenaar/AppData/Local/
+Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/Eigenaar/App
+Data/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/E
+igenaar/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><
+C:/Users/Eigenaar/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
+cmr8.pfb><C:/Users/Eigenaar/AppData/Local/Programs/MiKTeX/fonts/type1/public/am
+sfonts/cm/cmr9.pfb><C:/Users/Eigenaar/AppData/Local/Programs/MiKTeX/fonts/type1
+/public/amsfonts/cm/cmsy10.pfb><C:/Users/Eigenaar/AppData/Local/Programs/MiKTeX
+/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/Eigenaar/AppData/Local/Pro
+grams/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt10.pfb><C:/Users/Eigenaar/AppDa
+ta/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt9.pfb>
+Output written on Jietse_Verweirder_Project_PopProc.pdf (30 pages, 23929396 byt
+es).
+PDF statistics:
+ 221 PDF objects out of 1000 (max. 8388607)
+ 0 named destinations out of 1000 (max. 500000)
+ 156 words of extra memory for PDF output out of 10000 (max. 10000000)
+

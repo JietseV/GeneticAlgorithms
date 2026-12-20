@@ -1,0 +1,67 @@
+\begin{thebibliography}{10}
+
+\bibitem{babatunde2014genetic}
+O.~H. Babatunde, L.~Armstrong, J.~Leng, and D.~Diepeveen.
+\newblock A genetic algorithm-based feature selection.
+\newblock {\em International Journal of Electronics Communication and Computer
+  Engineering}, 2014.
+
+\bibitem{babu2014analysis}
+A.~N. Babu, T.~Ramana, and S.~Sivanagaraju.
+\newblock Analysis of optimal power flow problem based on two stage
+  initialization algorithm.
+\newblock {\em International Journal of Electrical Power \& Energy Systems},
+  55:91--99, 2014.
+
+\bibitem{Drezner-Drezner}
+Z.~Drezner and T.~D. Drezner.
+\newblock Biologically inspired parent selection in genetic algorithms.
+\newblock {\em Annals of Operations Research}, 287:161--183, July 2019.
+\newblock https://doi.org/10.1007/s10479-019-03343-7.
+
+\bibitem{whole_arithmetic_crossover}
+M.~Furqan, Hartono, E.~Ongko, and M.~Ikhsan.
+\newblock Performance of arithmetic crossover and heuristic crossover in
+  genetic algorithm based on alpha parameter.
+\newblock {\em IOSR Journal of Computer Engineering}, 19:31--36, October 2017.
+\newblock doi: 10.9790/0661-1905013136.
+
+\bibitem{Himmelblau}
+D.~M. Himmelblau.
+\newblock {\em Applied Nonlinear Programming}.
+\newblock McGraw-Hill, June 1972.
+
+\bibitem{rank_selection}
+K.~Jebari.
+\newblock Selection methods for genetic algorithms.
+\newblock {\em International Journal of Emerging Sciences}, 3:333--344,
+  December 2013.
+
+\bibitem{term_crit}
+M.~Kumar, M.~Husain, N.~Upreti, and D.~Gupta.
+\newblock Genetic algorithm: Review and application.
+\newblock {\em Available at SSRN 3529843}, 2010.
+
+\bibitem{Lecture3}
+S.~Maere.
+\newblock Genetic algorithms.
+\newblock Lecture presentation, Ghent University, November 2020.
+\newblock Lecture 3.
+
+\bibitem{maulik2000genetic}
+U.~Maulik and S.~Bandyopadhyay.
+\newblock Genetic algorithm-based clustering technique.
+\newblock {\em Pattern recognition}, 33(9):1455--1465, 2000.
+
+\bibitem{creep_mutation}
+M.~McInerney and A.~P. Dhawan.
+\newblock Use of genetic algorithms with backpropagation in training of
+  feedforward neural networks.
+\newblock In {\em IEEE international conference on neural networks}, pages
+  203--208. IEEE, 1993.
+
+\bibitem{Wolfram_Himmel}
+Wolfram alpha llc wolfram|alpha, 2018.
+\newblock Access: 24 November 2020.
+
+\end{thebibliography}

@@ -1,0 +1,175 @@
+\documentclass[11pt,a4paper,oneside]{article}
+
+% https://latexref.xyz/_005ctwocolumn.html -->	Very good reference for making this page!
+
+\usepackage{a4wide} 									% A little more text on the page
+\usepackage{amsmath} 									% Extensive mathematical possibilities
+\usepackage{url} 											% To process url's
+\usepackage{graphicx} 								% To process figures
+\usepackage[latin1]{inputenc} 				% To be able to type non-ascii characters
+\usepackage[small,bf]{caption} 				% To improve the captions
+\usepackage{multicol}									% To be able to put the text in multiple columns where we want
+\usepackage{fancyhdr}									% To customize the headers and footers
+\usepackage{listings}									% To be able to import code
+\usepackage{appendix}									% Make up of the appendices
+\usepackage{subcaption}								% Captions for subfigures
+\usepackage{titlesec}
+
+
+% Setting up the color scheme of the imported code%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{xcolor}
+
+\definecolor{codegreen}{rgb}{0,0.6,0}
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}
+\definecolor{codepurple}{rgb}{0.58,0,0.82}
+\definecolor{backcolour}{rgb}{0.95,0.95,0.92}
+
+\lstdefinestyle{mystyle}{
+    backgroundcolor=\color{backcolour},   
+    commentstyle=\color{codegreen},
+    keywordstyle=\color{magenta},
+    numberstyle=\tiny\color{codegray},
+    stringstyle=\color{codepurple},
+    basicstyle=\ttfamily\footnotesize,
+    breakatwhitespace=false,         
+    breaklines=true,                 
+    captionpos=b,                    
+    keepspaces=true,                 
+    numbers=left,                    
+    numbersep=5pt,                  
+    showspaces=false,                
+    showstringspaces=false,
+    showtabs=false,                  
+    tabsize=2
+}
+
+\lstset{style=mystyle}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage{lipsum}
+
+
+%\setlength{\parindent}{0cm} 					% Don't indent on the first line of the paragraph
+\setlength{\columnsep}{5mm}						% Width between the columns
+%\setlength{\parskip}{2mm}							% Space after the end of a paragraph
+
+\renewcommand{\baselinestretch}{1.0} 						% The interline distance
+\renewcommand{\thesection}{} 										% Sectionnumbers gone
+\renewcommand\thesubsection{} 									% Subsectionnumbers gone
+%\renewcommand{\refname}{}											% Delete the automatic title from the references
+\titlelabel{\llap{\makebox[1cm][l]{\thetitle}}\hspace*{0mm}}
+\titlespacing\section{0pt}{6pt plus 2pt minus 2pt}{1pt plus 2pt minus 2pt}
+
+
+
+\newcommand{\titles}{Genetic Algorithms}					% Title of document (making it a variable)
+\newcommand{\authors}{Jietse Verweirder}					% Name of author(s) (making it a variable)
+\newcommand{\supervisors}{Prof. Dr. Luc Lens \& Prof Dr. Ir. Steven Maere} 	% Name of supervisor(s) (making it a variable)
+\newcommand{\course}{Population Processes}				% Name of the course (making it a variable)
+\newcommand{\forceindent}{\leavevmode{\parindent=0em\indent}}
+
+% Set up the header and footer %																									
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%																									
+\pagestyle{fancy}																																	
+\fancyhf{}																																				
+\rhead{\titles}										% What comes right in the headers (authors)			
+\lhead{\authors}									% What comes left in the headers (title)				
+\rfoot{\thepage}									% What comes right in the footer (page number)	
+\lfoot{\course}
+																																									
+\fancypagestyle{firstpage}{%			% Deviating first page													
+	\lhead {}																																				
+	\rhead{}}																																				
+																																									
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+\thispagestyle{firstpage}					% Insert deviating first page
+
+
+\begin{flushleft}
+
+\Huge
+\textbf{\titles}										% Title of document
+
+\large
+\textbf{Author:} 
+
+\authors													% Name of the author(s)
+
+\textbf{Supervisors:} 
+
+\supervisors					% Name of supervisor(s)
+
+\textbf{Course:} 
+
+\course										% Name of the course
+
+\end{flushleft}
+
+
+\begin{flushleft}
+
+
+\textbf{\textit{Keywords - }}\input{./Keywords/Keywords}								% Make a seperate document for the keywords
+
+
+\textbf{\textit{Abstract - }}\input{./Abstract/Abstract}									% Make a seperate document for the abstract	
+
+\end{flushleft}
+
+\begin{multicols*}{2}
+\large
+\section{Introduction}
+\normalsize
+
+\input{./Introduction/Introduction}							% Make a seperate document for the introduction
+
+
+\large
+\section{Methods}
+\normalsize
+
+\input{./Methods/Methods}										% Make a seperate document for the methods
+
+
+\large
+\section{Results}
+\normalsize
+
+\input{./Results/Results}										% Make a seperate document for the results
+
+
+\large
+\section{Discussion \& Conclusion}
+\normalsize
+
+\input{./Discussion/Discussion}								% Make a seperate document for the discussion
+
+
+%\large
+%\textbf{Summary \& Conclusion}
+%\normalsize
+%
+%\input{./SummaryConclusion/SummaryConclusion}					% Make a seperate document for the summary & conclusion
+
+
+\large
+\section{Acknowledgments}
+\normalsize
+
+\input{./Acknowledgments/Acknowledgments}						% Make a seperate document for the acknowledgments
+
+\large
+%\textbf{References}
+%\vspace{-1.65cm}
+\normalsize
+
+\input{./References/References}								% Make a seperate document for the references
+\end{multicols*}
+
+\input{./Appendices/Appendices}
+\end{document}
